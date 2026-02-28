@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Motoko actor that stores and retrieves module metadata and documentation entries using in-memory maps, exposing add/get/list query and update methods.",
+  "feature_evidence.json": "Feature evidence report mapping each UI feature (Hero, ProjectStructure, ModulesOverview, etc.) to the files, components, test IDs, and confidence levels that implement them.",
+  "frontend-file-summaries.txt": "JSON dictionary providing one-line descriptions of every frontend source file, serving as a quick reference for the project's frontend structure.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH CSS custom properties for light and dark color themes used across the app.",
+  "frontend/index.html": "Minimal HTML entry point that mounts the React app into a root div and loads the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component that assembles the single-page layout by composing NavBar, Hero, ProjectStructure, ModulesOverview, Features, Documentation, GettingStarted, and Footer.",
+  "frontend/src/components/Documentation.tsx": "Renders three documentation cards (Architecture, API Reference, SOC Playbooks) with static fallback content enriched by backend data fetched via React Query.",
+  "frontend/src/components/Features.tsx": "Displays nine feature highlight cards covering SOC automation capabilities such as log ingestion, anomaly detection, threat enrichment, and SIEM integrations with neon-styled icons and tags.",
+  "frontend/src/components/Footer.tsx": "Renders the site footer with brand info, navigation links, tech stack badges, copyright, and a GitHub link. Includes smooth-scroll buttons and a caffeine.ai attribution link.",
+  "frontend/src/components/GettingStarted.tsx": "Displays a step-by-step getting-started section with numbered steps (clone, install, configure, set API keys, run scripts), each featuring a copyable code block with language labels.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section with a background image, cyberpunk styling, headline, stats row, and CTA buttons that smooth-scroll to the getting-started and documentation sections.",
+  "frontend/src/components/ModulesOverview.tsx": "Renders a grid of six SOC module cards (Ingestion, Detection, Enrichment, Response, Reporting, Integrations) merging static definitions with optional backend data fetched via useListModules.",
+  "frontend/src/components/NavBar.tsx": "Fixed top navigation bar with a logo, desktop nav links, and a mobile hamburger menu; highlights on scroll and smooth-scrolls to page sections on click.",
+  "frontend/src/components/ProjectStructure.tsx": "Interactive collapsible file-tree component that visualizes the full soc_security_automation project directory structure with folder/file icons and expand/collapse state.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an ICP backend actor (authenticated or anonymous) using React Query, and invalidates dependent queries whenever the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an Internet Identity authentication context and provider component, exposing login/logout functions, identity state, and login status via a React context hook.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching module metadata and documentation entries from the ICP backend actor.",
+  "frontend/src/index.css": "Global stylesheet that imports Google Fonts, configures Tailwind layers, and defines a cyberpunk dark theme with neon green/cyan CSS custom properties and utility classes.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped in QueryClientProvider and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with cyberpunk color tokens, custom fonts (Rajdhani, Fira Code), and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project state manifest describing the SOC Security Automation showcase website, its architectural notes, existing features, and image requirements at schema version 1.0.0."
+}

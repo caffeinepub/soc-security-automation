@@ -1,0 +1,180 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "SOC Security Automation Tools — Project Showcase Website",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create Hero section introducing the SOC Security Automation project with headline, tagline, and CTA button",
+      "acceptanceCriteria": [
+        "Hero section is the first visible section on the page",
+        "Headline clearly states the project name and purpose",
+        "CTA button scrolls to or links to the Getting Started section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "create",
+          "description": "Create Hero component with headline 'SOC Automation Hub', tagline describing it as a Python-based security automation toolkit for SOC Operations, and a CTA button that scrolls to the Getting Started section. Render the generated hero banner image from frontend/public/assets/generated/hero-banner.dim_1400x600.png as a full-width background."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Hero component as the first section in the app layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create interactive Project Structure section rendering the full collapsible directory tree",
+      "acceptanceCriteria": [
+        "All directories and files from the provided tree are displayed",
+        "Tree is collapsible/expandable per folder node",
+        "File and folder icons visually distinguish types"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProjectStructure.tsx",
+          "operation": "create",
+          "description": "Create ProjectStructure component displaying the full soc_security_automation/ directory tree with collapsible folder nodes. Include all directories: config/, src/ (with core/, ingestion/, detection/, enrichment/, response/, reporting/, integrations/), scripts/, tests/, logs/, data/, docs/. Use folder and file icons to distinguish types. Implement expand/collapse functionality for each folder."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the ProjectStructure component after the Hero section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create Modules Overview section with cards for each major module showing files and descriptions",
+      "acceptanceCriteria": [
+        "All six modules have dedicated cards or tab panels",
+        "Each card lists the relevant source files",
+        "Each card includes a short description of the module's role"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useModules.ts",
+          "operation": "create",
+          "description": "Create custom hook that calls the backend listModules() function to fetch module metadata dynamically. Return loading state, error state, and modules array."
+        },
+        {
+          "path": "frontend/src/components/ModulesOverview.tsx",
+          "operation": "create",
+          "description": "Create ModulesOverview component that uses the useModules hook to fetch and display six module cards (Ingestion, Detection, Enrichment, Response, Reporting, Integrations). Each card lists the module's files and shows a brief description of its purpose."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the ModulesOverview component after the ProjectStructure section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create Features & Capabilities section highlighting key SOC automation capabilities",
+      "acceptanceCriteria": [
+        "At least 6 distinct feature highlights are shown",
+        "Each feature has an icon or visual indicator and a short description",
+        "Section is visually distinct from the Modules section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Features.tsx",
+          "operation": "create",
+          "description": "Create Features component displaying at least 6 key capabilities: log ingestion from multiple sources, rule-based and anomaly detection, threat intelligence enrichment (VirusTotal, IP Geolocation, WHOIS), automated response actions (email/Slack alerts, firewall blocking, EDR isolation), PDF reporting and dashboard API, and SIEM/Jira/Splunk integrations. Each feature has an icon and short description."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Features component after the ModulesOverview section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create Documentation & Playbooks section referencing architecture.md, api_docs.md, and playbooks.md",
+      "acceptanceCriteria": [
+        "Three documentation cards are displayed for architecture, API docs, and playbooks",
+        "Each card has a title, description, and a 'View Docs' action element",
+        "Section is clearly labeled as Documentation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useDocumentation.ts",
+          "operation": "create",
+          "description": "Create custom hook that calls the backend listAllDocumentation() function to fetch documentation entries dynamically. Return loading state, error state, and documentation array."
+        },
+        {
+          "path": "frontend/src/components/Documentation.tsx",
+          "operation": "create",
+          "description": "Create Documentation component that uses the useDocumentation hook to fetch and display three documentation cards for architecture.md (system architecture overview), api_docs.md (API reference), and playbooks.md (SOC response playbooks). Each card has a title, description, and a 'View Docs' placeholder button."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Documentation component after the Features section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create Getting Started section showing installation and setup steps with styled code blocks",
+      "acceptanceCriteria": [
+        "Step-by-step installation instructions are shown",
+        "Terminal/shell commands are displayed in styled code blocks",
+        "All four run scripts are referenced"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/GettingStarted.tsx",
+          "operation": "create",
+          "description": "Create GettingStarted component displaying setup steps: clone the repo, install requirements (requirements.txt), run setup.py, copy .env.example to .env and configure API keys (referencing api_keys.example.json and config/config.yaml), and run available scripts (run_ingestion.py, run_detection.py, run_enrichment.py, run_response.py). Display all terminal commands in styled code blocks with monospace font. Add an id attribute for smooth scrolling from the Hero CTA."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the GettingStarted component after the Documentation section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Apply dark cybersecurity-themed visual design across the entire site",
+      "acceptanceCriteria": [
+        "Dark background with neon accent colors is applied site-wide",
+        "Code and file names use monospace fonts",
+        "All sections follow the same color and typography system"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Apply dark cybersecurity theme globally: near-black background (#0a0a0a or similar), neon green (#00ff41) or cyan (#00d9ff) accent colors for highlights and interactive elements, monospace typography for code and file names (e.g., 'Fira Code', 'Courier New', monospace), subtle grid or terminal-style texture. Set body and root background, text colors, and accent color variables."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with cybersecurity colors: define custom dark background color (e.g., 'cyber-dark'), neon green and cyan accent colors (e.g., 'neon-green', 'neon-cyan'), and monospace font family for code. Ensure consistent section spacing utilities."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Wire generated hero banner image as full-width background for Hero section",
+      "acceptanceCriteria": [
+        "Hero section renders the generated banner as a background image",
+        "Image is loaded from frontend/public/assets/generated/hero-banner.dim_1400x600.png",
+        "Text overlaid on the banner remains legible"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Ensure Hero component renders the generated hero banner image from frontend/public/assets/generated/hero-banner.dim_1400x600.png as a full-width background. Apply dark overlay or gradient to ensure text (headline, tagline, CTA) remains legible over the image."
+        }
+      ]
+    }
+  ]
+}

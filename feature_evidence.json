@@ -1,0 +1,156 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-hero-section-that-introduces-the-soc-security-automation-project-with-a-headline-tagline-describing-it-as-a-python-based-security-automation-toolkit-for-soc-operations-and-a-call-to-action-button-linking-to-the-getting-started-section",
+      "featureTitle": "Create a Hero section that introduces the SOC Security Automation project with a headline, tagline describing it as a Python-based security automation toolkit for SOC Operations, and a call-to-action button linking to the Getting Started section.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Hero.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-interactive-project-structure-section-that-renders-the-full-directory-tree-soc-security-automation-as-a-visual-collapsible-file-tree-include-all-files-and-folders-exactly-as-provided-config-src-with-core-ingestion-detection-enrichment-response-reporting-integrations-scripts-tests-logs-data-docs",
+      "featureTitle": "Create an interactive Project Structure section that renders the full directory tree (soc_security_automation/) as a visual, collapsible file tree. Include all files and folders exactly as provided: config/, src/ with core/, ingestion/, detection/, enrichment/, response/, reporting/, integrations/, scripts/, tests/, logs/, data/, docs/.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ProjectStructure.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-modules-overview-section-with-cards-or-tabs-for-each-major-module-ingestion-detection-enrichment-response-reporting-and-integrations-each-card-must-list-the-module-s-files-with-a-brief-description-of-its-purpose-e-g-ingestion-log-collector-py-syslog-listener-py-file-monitor-py-api-ingestor-py-collecting-logs-from-various-sources-detection-rule-engine-py-sigma-parser-py-anomaly-detector-py-enrichment-threat-intel-py-virustotal-lookup-py-ip-geolocation-py-whois-lookup-py-response-alert-manager-py-email-notifier-py-slack-notifier-py-firewall-blocker-py-edr-isolation-py-reporting-report-generator-py-pdf-exporter-py-dashboard-api-py-integrations-siem-connector-py-jira-connector-py-splunk-connector-py",
+      "featureTitle": "Create a Modules Overview section with cards or tabs for each major module: Ingestion, Detection, Enrichment, Response, Reporting, and Integrations. Each card must list the module's files with a brief description of its purpose (e.g., Ingestion: log_collector.py, syslog_listener.py, file_monitor.py, api_ingestor.py — collecting logs from various sources; Detection: rule_engine.py, sigma_parser.py, anomaly_detector.py; Enrichment: threat_intel.py, virustotal_lookup.py, ip_geolocation.py, whois_lookup.py; Response: alert_manager.py, email_notifier.py, slack_notifier.py, firewall_blocker.py, edr_isolation.py; Reporting: report_generator.py, pdf_exporter.py, dashboard_api.py; Integrations: siem_connector.py, jira_connector.py, splunk_connector.py).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ModulesOverview.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-features-capabilities-section-highlighting-the-key-soc-automation-capabilities-log-ingestion-from-multiple-sources-syslog-file-api-rule-based-and-anomaly-detection-threat-intelligence-enrichment-virustotal-ip-geolocation-whois-automated-response-actions-email-slack-alerts-firewall-blocking-edr-isolation-pdf-reporting-and-dashboard-api-and-siem-jira-splunk-integrations",
+      "featureTitle": "Create a Features & Capabilities section highlighting the key SOC automation capabilities: log ingestion from multiple sources (syslog, file, API), rule-based and anomaly detection, threat intelligence enrichment (VirusTotal, IP Geolocation, WHOIS), automated response actions (email/Slack alerts, firewall blocking, EDR isolation), PDF reporting and dashboard API, and SIEM/Jira/Splunk integrations.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Features.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-documentation-playbooks-section-referencing-the-three-documentation-files-architecture-md-system-architecture-overview-api-docs-md-api-reference-and-playbooks-md-soc-response-playbooks-each-entry-should-have-a-title-description-and-a-placeholder-button-or-badge-labeled-view-docs",
+      "featureTitle": "Create a Documentation & Playbooks section referencing the three documentation files: architecture.md (system architecture overview), api_docs.md (API reference), and playbooks.md (SOC response playbooks). Each entry should have a title, description, and a placeholder button or badge labeled 'View Docs'.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Documentation.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-getting-started-installation-section-showing-the-setup-steps-clone-the-repo-install-requirements-requirements-txt-run-setup-py-copy-env-example-to-env-and-configure-api-keys-referencing-api-keys-example-json-and-config-config-yaml-and-then-run-available-scripts-run-ingestion-py-run-detection-py-run-enrichment-py-run-response-py-display-code-snippets-in-styled-code-blocks",
+      "featureTitle": "Create a Getting Started / Installation section showing the setup steps: clone the repo, install requirements (requirements.txt), run setup.py, copy .env.example to .env and configure API keys (referencing api_keys.example.json and config/config.yaml), and then run available scripts (run_ingestion.py, run_detection.py, run_enrichment.py, run_response.py). Display code snippets in styled code blocks.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/GettingStarted.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-dark-cybersecurity-themed-visual-design-across-the-entire-site-dark-background-near-black-neon-green-or-cyan-accent-colors-for-highlights-and-interactive-elements-monospace-typography-for-code-and-file-names-subtle-grid-or-terminal-style-textures-and-consistent-section-spacing-enforce-the-theme-globally",
+      "featureTitle": "Apply a dark, cybersecurity-themed visual design across the entire site: dark background (near-black), neon green or cyan accent colors for highlights and interactive elements, monospace typography for code and file names, subtle grid or terminal-style textures, and consistent section spacing. Enforce the theme globally.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-generate-and-render-a-hero-banner-image-with-a-dark-cybersecurity-aesthetic-featuring-abstract-network-nodes-circuit-patterns-and-a-subtle-terminal-code-motif-as-a-full-width-background-for-the-hero-section-save-as-a-static-asset-at-frontend-public-assets-generated-hero-banner-png",
+      "featureTitle": "Generate and render a hero banner image with a dark cybersecurity aesthetic featuring abstract network nodes, circuit patterns, and a subtle terminal/code motif as a full-width background for the Hero section. Save as a static asset at frontend/public/assets/generated/hero-banner.png.",
+      "files": [
+        "frontend/src/components/Hero.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

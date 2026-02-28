@@ -1,0 +1,176 @@
+{
+  "kind": "build_request",
+  "title": "SOC Security Automation Tools — Project Showcase Website",
+  "projectName": "SOC Automation Hub",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a Hero section that introduces the SOC Security Automation project with a headline, tagline describing it as a Python-based security automation toolkit for SOC Operations, and a call-to-action button linking to the Getting Started section.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "create a website for Developing Security Automation Tools with Python for SOC Operations"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section is the first visible section on the page",
+        "Headline clearly states the project name and purpose",
+        "CTA button scrolls to or links to the Getting Started section"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create an interactive Project Structure section that renders the full directory tree (soc_security_automation/) as a visual, collapsible file tree. Include all files and folders exactly as provided: config/, src/ with core/, ingestion/, detection/, enrichment/, response/, reporting/, integrations/, scripts/, tests/, logs/, data/, docs/.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "soc_security_automation/\n│\n├── README.md\n├── requirements.txt\n├── setup.py"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All directories and files from the provided tree are displayed",
+        "Tree is collapsible/expandable per folder node",
+        "File and folder icons visually distinguish types"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a Modules Overview section with cards or tabs for each major module: Ingestion, Detection, Enrichment, Response, Reporting, and Integrations. Each card must list the module's files with a brief description of its purpose (e.g., Ingestion: log_collector.py, syslog_listener.py, file_monitor.py, api_ingestor.py — collecting logs from various sources; Detection: rule_engine.py, sigma_parser.py, anomaly_detector.py; Enrichment: threat_intel.py, virustotal_lookup.py, ip_geolocation.py, whois_lookup.py; Response: alert_manager.py, email_notifier.py, slack_notifier.py, firewall_blocker.py, edr_isolation.py; Reporting: report_generator.py, pdf_exporter.py, dashboard_api.py; Integrations: siem_connector.py, jira_connector.py, splunk_connector.py).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All six modules have dedicated cards or tab panels",
+        "Each card lists the relevant source files",
+        "Each card includes a short description of the module's role"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a Features & Capabilities section highlighting the key SOC automation capabilities: log ingestion from multiple sources (syslog, file, API), rule-based and anomaly detection, threat intelligence enrichment (VirusTotal, IP Geolocation, WHOIS), automated response actions (email/Slack alerts, firewall blocking, EDR isolation), PDF reporting and dashboard API, and SIEM/Jira/Splunk integrations.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 6 distinct feature highlights are shown",
+        "Each feature has an icon or visual indicator and a short description",
+        "Section is visually distinct from the Modules section"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a Documentation & Playbooks section referencing the three documentation files: architecture.md (system architecture overview), api_docs.md (API reference), and playbooks.md (SOC response playbooks). Each entry should have a title, description, and a placeholder button or badge labeled 'View Docs'.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "docs/\n    ├── architecture.md\n    ├── api_docs.md\n    └── playbooks.md"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three documentation cards are displayed for architecture, API docs, and playbooks",
+        "Each card has a title, description, and a 'View Docs' action element",
+        "Section is clearly labeled as Documentation"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a Getting Started / Installation section showing the setup steps: clone the repo, install requirements (requirements.txt), run setup.py, copy .env.example to .env and configure API keys (referencing api_keys.example.json and config/config.yaml), and then run available scripts (run_ingestion.py, run_detection.py, run_enrichment.py, run_response.py). Display code snippets in styled code blocks.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "requirements.txt",
+          "setup.py",
+          ".env.example",
+          "config/",
+          "scripts/"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Step-by-step installation instructions are shown",
+        "Terminal/shell commands are displayed in styled code blocks",
+        "All four run scripts are referenced"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Store the project module metadata (module names, file lists, descriptions) and documentation entries in the Motoko backend as stable state so the frontend can query and render them dynamically.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend exposes query functions returning module records (name, files, description)",
+        "Backend exposes query functions returning documentation entries (title, description)",
+        "Data persists across canister upgrades"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Apply a dark, cybersecurity-themed visual design across the entire site: dark background (near-black), neon green or cyan accent colors for highlights and interactive elements, monospace typography for code and file names, subtle grid or terminal-style textures, and consistent section spacing. Enforce the theme globally.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dark background with neon accent colors is applied site-wide",
+        "Code and file names use monospace fonts",
+        "All sections follow the same color and typography system"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Generate and render a hero banner image with a dark cybersecurity aesthetic featuring abstract network nodes, circuit patterns, and a subtle terminal/code motif as a full-width background for the Hero section. Save as a static asset at frontend/public/assets/generated/hero-banner.png.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section renders the generated banner as a background image",
+        "Image is loaded from frontend/public/assets/generated/hero-banner.png",
+        "Text overlaid on the banner remains legible"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not implement or execute any Python backend logic — the Python codebase is referenced for documentation/display purposes only",
+    "All backend logic must use Motoko in a single actor",
+    "Do not use blue or purple as primary accent colors"
+  ],
+  "nonGoals": [
+    "Running or executing any Python scripts on the backend",
+    "Implementing real VirusTotal, Splunk, Jira, or SIEM API integrations",
+    "User authentication or login functionality",
+    "Real-time log streaming or live threat detection"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Dark cybersecurity hero banner with abstract glowing network nodes, circuit board lines, and faint terminal/code text fragments on a near-black background with neon green/cyan accents (hero-banner.dim_1400x600.png)"
+    ],
+    "edits": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "frontend/src/index.css": "Global dark cybersecurity theme with OKLCH color tokens, neon green/cyan accents, Rajdhani/Fira Code fonts, grid background utilities, neon glow effects, and custom scrollbar styling.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with cyber-themed color tokens (neon-green, neon-cyan, cyber-dark/surface variants), Rajdhani display font, Fira Code mono font, neon glow box shadows, and custom keyframe animations.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching module metadata (useListModules) and documentation entries (useListDocumentation) from the Motoko backend.",
+  "frontend/src/App.tsx": "Root app component that composes NavBar, Hero, ProjectStructure, ModulesOverview, Features, Documentation, GettingStarted, and Footer sections in a single-page layout.",
+  "frontend/src/components/NavBar.tsx": "Fixed top navigation bar with SOC Auto branding, smooth-scroll nav links, scroll-aware background blur, and a responsive mobile menu.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section with the generated banner as background, dark overlay, neon corner accents, headline/tagline, project stats, and CTA buttons.",
+  "frontend/src/components/ProjectStructure.tsx": "Interactive collapsible directory tree rendering the full soc_security_automation/ file structure with folder/file icons, alongside a module description panel.",
+  "frontend/src/components/ModulesOverview.tsx": "Six module cards (Ingestion, Detection, Enrichment, Response, Reporting, Integrations) fetched from backend with static fallback, each showing files and descriptions.",
+  "frontend/src/components/Features.tsx": "Nine feature highlight cards covering all SOC automation capabilities with icons, descriptions, and tag badges in alternating neon-green/cyan styling.",
+  "frontend/src/components/Documentation.tsx": "Three documentation cards for architecture.md, api_docs.md, and playbooks.md with backend-enriched descriptions, topic tags, and View Docs buttons.",
+  "frontend/src/components/GettingStarted.tsx": "Step-by-step installation guide with styled terminal code blocks (copy-to-clipboard), covering clone, install, configure, API keys, and run scripts steps.",
+  "frontend/src/components/Footer.tsx": "Site footer with brand logo, navigation links, tech stack badges, copyright, caffeine.ai attribution with UTM tracking, and GitHub link."
+}
